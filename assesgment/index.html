@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Foodssssssss</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.5;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            background-color: #643200;
+            color: white;
+        }
+
+        .nav-links a {
+            color: white;
+            margin-left: 15px;
+            text-decoration: none;
+        }
+
+        .nav-links a:hover {
+            color: #ff9900;
+        }
+
+        .hero {
+            height: 70vh;
+            background-image: url('veg.jpg');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero-logo {
+            width: 120px;
+            border: 2px solid white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        table {
+            width: 80%;
+            margin: 40px auto;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid#643200;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #643200;
+        }
+
+        .pricing {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 40px 0;
+        }
+
+        .pricing div {
+            border: 1px solid #643200;
+            padding: 20px;
+            width: 220px;
+            margin: 10px;
+            border-radius: 30px;
+            background-color: #fff3e6;
+        }
+
+        .contact form {
+            width: 90%;
+            max-width: 500px;
+            margin: 30px auto;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact label {
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        .contact input, .contact textarea, .contact select, .contact button {
+            padding: 8px;
+            margin-bottom: 15px;
+            font-size: 1em;
+        }
+
+        .contact button {
+            background-color: #643200;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: #643200;
+        }
+
+        .multimedia {
+            text-align: center;
+            margin: 4px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#"><img src="rainbow-food-vegetable-png-24.png" alt="Logo" class="hero-logo"></a>
+        <nav class="nav-links">
+            <a href="#features">Foods</a>
+            <a href="#pricing">Pricing</a>
+            <a href="#contact">Contact</a>
+            <a href="#multimedia">Video</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        
+    </section>
+
+    <section id="features">
+        <table>
+            <tr>
+                <th>Food Item</th>
+                <th>Organic</th>
+                <th>Freshness</th>
+                <th>Price per kg</th>
+            </tr>
+            <tr>
+                <td>Carrots</td>
+                <td>Yes</td>
+                <td>High</td>
+                <td>20 RS</td>
+            </tr>
+            <tr>
+                <td>Beetroot</td>
+                <td>Yes</td>
+                <td>Very Fresh</td>
+                <td>30 RS</td>
+            </tr>
+            <tr>
+                <td>Tomatoes</td>
+                <td>Yes</td>
+                <td>Fresh</td>
+                <td>50 RS</td>
+            </tr>
+            <tr>
+                <td>Potatoes</td>
+                <td>No</td>
+                <td>Moderate</td>
+                <td>35 RS</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="pricing" class="pricing">
+        <div>
+            <h3>Vegetable Pack</h3>
+            <ul>
+                <li>Carrots - 1kg</li>
+                <li>Beetroot - 500g</li>
+                <li>Tomatoes - 1kg</li>
+                <li>Price: 200 RS</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Fruit Pack</h3>
+            <ul>
+                <li>Apples - 1kg</li>
+                <li>Bananas - 1kg</li>
+                <li>Oranges - 1kg</li>
+                <li>Price: 600 RS</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Mixed Pack</h3>
+            <ul>
+                <li>Carrots - 1kg</li>
+                <li>Beetroot - 500g</li>
+                <li>Apples - 1kg</li>
+                <li>Bananas - 1kg</li>
+                <li>Price: $15</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+    <h2 style="text-align:center; margin-bottom:20px;">Contact Us</h2>
+    <form>
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" placeholder="Your name">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="example@mail.com">
+
+        <label for="subject">Subject:</label>
+        <input type="text" id="subject" placeholder="Subject">
+
+        <label for="message">Message:</label>
+        <textarea id="message" rows="4" placeholder="Your message..."></textarea>
+
+        <label for="category">Category:</label>
+        <select id="category">
+            <option value="">Select</option>
+            <option value="order">Order Inquiry</option>
+            <option value="feedback">Feedback</option>
+            <option value="other">Other</option>
+        </select>
+
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+    <section id="multimedia" class="multimedia">
+        <h2>Our Food Video</h2>
+        <iframe width="560" height="315" 
+            src="https://www.youtube-nocookie.com/embed/SdIfXWAKioI?si=Ue_6C9_mrgeD9v5F" 
+            title="YouTube video player" frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen>
+        </iframe>
+    </section>
+
+</body>
+</html>
